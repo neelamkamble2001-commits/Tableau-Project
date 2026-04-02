@@ -15,7 +15,7 @@ This project is an interactive **Analytics Report** built in Tableau using the S
 * **Top Products:** The *Canon imageCLASS Advanced Copier* is the top revenue generator, contributing over **$61K** in sales.
 
 ## **📈 Dashboard Preview**
-![Superstore Analytics Dashboard](Superstore%20Dashboard.png)
+![Superstore Analytics Dashboard]:(Superstore%20Dashboard.png)
 
 ## **🛠️ Technical Stack**
 * **Tool:** Tableau Desktop
